@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Findaly — Responsive Navigation</title>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="styles/nav.css">
+</head>
+
+<body>
+	<!-- Single Responsive Header Component -->
+	<header class="findaly-header">
+		<div class="nav-card">
+
+			<!-- Top Row (Logo, Search, Actions, Hamburger) -->
+			<div class="nav-top-row">
+				<!-- Brand Logo -->
+				<div class="brand">
+					<span class="logo-text">findaly</span>
+				</div>
+
+				<!-- List Yacht Button (Desktop Only) -->
+				<button class="list-yacht-btn desktop-only">
+					<span class="plus-icon">+</span> List a yacht
+				</button>
+
+				<!-- Search Container (Responsive) -->
+				<div class="search-container">
+					<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+						stroke-linecap="round" stroke-linejoin="round">
+						<circle cx="11" cy="11" r="8"></circle>
+						<line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+					</svg>
+					<input type="text" placeholder="Search yachts, ports, services..." aria-label="Search">
+				</div>
+
+				<!-- Desktop Icons Group (Desktop Only) -->
+				<div class="desktop-actions desktop-only">
+					<button class="action-item">
+						<div class="icon-wrap">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+								stroke-linecap="round" stroke-linejoin="round">
+								<path
+									d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+								</path>
+							</svg>
+						</div>
+						<span class="action-label">Saved</span>
+					</button>
+
+					<button class="action-item">
+						<div class="icon-wrap">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+								stroke-linecap="round" stroke-linejoin="round">
+								<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+							</svg>
+						</div>
+						<span class="action-label">Messages</span>
+					</button>
+
+					<button class="action-item">
+						<div class="icon-wrap">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+								stroke-linecap="round" stroke-linejoin="round">
+								<rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+								<line x1="16" y1="2" x2="16" y2="6"></line>
+								<line x1="8" y1="2" x2="8" y2="6"></line>
+								<line x1="3" y1="10" x2="21" y2="10"></line>
+							</svg>
+						</div>
+						<span class="action-label">Bookings</span>
+					</button>
+
+					<button class="action-item">
+						<div class="icon-wrap">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+								stroke-linecap="round" stroke-linejoin="round">
+								<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+								<circle cx="12" cy="7" r="4"></circle>
+							</svg>
+						</div>
+						<span class="action-label">Profile</span>
+					</button>
+
+					<button class="action-item">
+						<div class="icon-wrap">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+								stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="12" cy="12" r="1.5"></circle>
+								<circle cx="19" cy="12" r="1.5"></circle>
+								<circle cx="5" cy="12" r="1.5"></circle>
+							</svg>
+						</div>
+						<span class="action-label">More</span>
+					</button>
+				</div>
+
+				<!-- Mobile Hamburger Toggle (Mobile Only) -->
+				<button class="mobile-hamburger mobile-only" id="hamburgerToggle" aria-label="Toggle menu">
+					<div class="bar"></div>
+					<div class="bar"></div>
+					<div class="bar"></div>
+				</button>
+			</div>
+
+			<!-- Separator line (Desktop Only) -->
+			<div class="nav-separator desktop-only"></div>
+
+			<!-- Desktop Category Links Row (Desktop Only) -->
+			<div class="desktop-links-row desktop-only">
+				<a href="#" class="nav-link">Buy</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Sell</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Charter</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Destinations</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Brands</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Brokers</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Builders</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Services</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">News</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Guides</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Events</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link">Deals</a>
+				<span class="divider">|</span>
+				<a href="#" class="nav-link has-chevron">
+					More
+					<svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+						stroke-linecap="round" stroke-linejoin="round">
+						<polyline points="6 9 12 15 18 9"></polyline>
+					</svg>
+				</a>
+			</div>
+
+			<!-- Mobile Quick Categories Row (Mobile Only) -->
+			<div class="mobile-chips-row mobile-only">
+				<a href="#" class="mobile-nav-link selected">Buy</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Sell</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Charter</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Destinations</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Brands</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Brokers</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Builders</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Services</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">News</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Guides</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Events</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">Deals</a>
+				<span class="mobile-divider">|</span>
+				<a href="#" class="mobile-nav-link">More</a>
+			</div>
+
+			<!-- Mobile Bottom Tabs (Mobile Only) -->
+			<div class="mobile-tabs-row mobile-only">
+				<button class="tab-item active" data-tab="home">
+					<div class="tab-icon">
+						<!-- House Icon -->
+						<svg viewBox="0 0 24 24" fill="currentColor">
+							<path
+								d="M20 20C20 20.5523 19.5523 21 19 21H15V15H9V21H5C4.44772 21 4 20.5523 4 20V11H1.79289C1.16298 11 0.847119 10.2371 1.29289 9.7913L11.2929 0.291296C11.6834 -0.0970987 12.3166 -0.0970987 12.7071 0.291296L22.7071 9.7913C23.1529 10.2371 22.837 11 22.2071 11H20V20Z">
+							</path>
+						</svg>
+					</div>
+					<span class="tab-text">Home</span>
+				</button>
+
+				<button class="tab-item" data-tab="search">
+					<div class="tab-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+							stroke-linecap="round" stroke-linejoin="round">
+							<circle cx="11" cy="11" r="8"></circle>
+							<line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+						</svg>
+					</div>
+					<span class="tab-text">Search</span>
+				</button>
+
+				<button class="tab-item" data-tab="saved">
+					<div class="tab-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+							stroke-linecap="round" stroke-linejoin="round">
+							<path
+								d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+							</path>
+						</svg>
+					</div>
+					<span class="tab-text">Saved</span>
+				</button>
+
+				<button class="tab-item" data-tab="messages">
+					<div class="tab-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+							stroke-linecap="round" stroke-linejoin="round">
+							<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+						</svg>
+					</div>
+					<span class="tab-text">Messages</span>
+				</button>
+
+				<button class="tab-item" data-tab="profile">
+					<div class="tab-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+							stroke-linecap="round" stroke-linejoin="round">
+							<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+							<circle cx="12" cy="7" r="4"></circle>
+						</svg>
+					</div>
+					<span class="tab-text">Profile</span>
+				</button>
+			</div>
+		</div>
+
+		<!-- Mobile Navigation Drawer Overlay (Mobile Only) -->
+		<div class="mobile-drawer mobile-only" id="mobileDrawer">
+			<div class="drawer-header">
+				<div class="brand">
+					<span class="logo-text">findaly</span>
+				</div>
+				<button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+			</div>
+			<nav class="drawer-nav">
+				<a href="#" class="drawer-link">Buy</a>
+				<a href="#" class="drawer-link">Sell</a>
+				<a href="#" class="drawer-link">Charter</a>
+				<a href="#" class="drawer-link">Destinations</a>
+				<a href="#" class="drawer-link">Brands</a>
+				<a href="#" class="drawer-link">Brokers</a>
+				<a href="#" class="drawer-link">Builders</a>
+				<a href="#" class="drawer-link">Services</a>
+				<a href="#" class="drawer-link">News</a>
+				<a href="#" class="drawer-link">Guides</a>
+				<a href="#" class="drawer-link">Events</a>
+				<a href="#" class="drawer-link">Deals</a>
+			</nav>
+			<div class="drawer-footer">
+				<button class="list-yacht-btn" style="width: 100%; display: flex; justify-content: center;">
+					<span class="plus-icon">+</span> List a yacht
+				</button>
+			</div>
+		</div>
+		<div class="drawer-overlay mobile-only" id="drawerOverlay"></div>
+	</header>
+
+
+
+	<script>
+		// Hamburger Menu Toggle Logic
+		const hamburgerToggle = document.getElementById('hamburgerToggle');
+		const drawerClose = document.getElementById('drawerClose');
+		const mobileDrawer = document.getElementById('mobileDrawer');
+		const drawerOverlay = document.getElementById('drawerOverlay');
+
+		function toggleDrawer() {
+			mobileDrawer.classList.toggle('open');
+			drawerOverlay.classList.toggle('active');
+			document.body.classList.toggle('no-scroll');
+		}
+
+		hamburgerToggle.addEventListener('click', toggleDrawer);
+		drawerClose.addEventListener('click', toggleDrawer);
+		drawerOverlay.addEventListener('click', toggleDrawer);
+
+		// Tab switching logic for mobile tabs
+		const tabItems = document.querySelectorAll('.tab-item');
+		tabItems.forEach(item => {
+			item.addEventListener('click', () => {
+				tabItems.forEach(i => i.classList.remove('active'));
+				item.classList.add('active');
+			});
+		});
+
+		// Selection toggle logic on chips (visual selection feedback)
+		const chipItems = document.querySelectorAll('.chip-item');
+		chipItems.forEach(chip => {
+			chip.addEventListener('click', () => {
+				chip.classList.toggle('selected');
+			});
+		});
+	</script>
+</body>
+
+</html>
